@@ -1,0 +1,5 @@
+name = "hypercube-liminal-burning"
+defaultTargets = ["Hypercube"]
+
+[[lean_lib]]
+name = "Hypercube"

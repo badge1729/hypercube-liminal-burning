@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the proof or its formalization."
+title: "Persistent liminal burning on the hypercube with up to n choices"
+authors:
+  - name: "badge1729"
+license: MIT
+type: software
+keywords:
+  - hypercube
+  - liminal burning
+  - Lean 4
